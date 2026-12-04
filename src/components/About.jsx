@@ -54,11 +54,12 @@ export default function About() {
 
             <FadeIn delay={0.2}>
               <p className="text-[#ffffff70] text-base leading-relaxed mb-8">
-                My most exciting work involves integrating multiple broker APIs
-                (Angel One, Upstox, Zerodha, Groww) and building an end-to-end
-                automated trading bot with real-time market data streaming and
-                strategy execution. I love working on complex systems that need
-                to be fast, reliable, and scalable.
+                My experience includes designing and developing RESTful APIs,
+                integrating third-party services, implementing secure payment
+                processing systems, optimizing database performance, and
+                building reliable backend architectures. I enjoy solving complex
+                engineering challenges and developing efficient, maintainable,
+                and scalable systems that deliver real-world impact.
               </p>
             </FadeIn>
 

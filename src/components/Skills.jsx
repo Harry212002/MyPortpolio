@@ -10,12 +10,7 @@ const skillGroups = [
   {
     category: "Frameworks",
     icon: "⚙",
-    skills: [
-      "Django",
-      "Flask",
-      "React.js",
-      "FastAPI",
-    ],
+    skills: ["Django", "Flask", "FastAPI", "React.js"],
   },
   {
     category: "Tools & DevOps",
@@ -39,12 +34,12 @@ const skillGroups = [
 const allSkills = [
   "Python",
   "Django",
+  "FastAPI",
+  "Flask",
   "React.js",
   "WebSocket",
   "PostgreSQL",
   "Docker",
-  "Java",
-  "Flask",
   "MongoDB",
   "HubSpot",
   "REST APIs",

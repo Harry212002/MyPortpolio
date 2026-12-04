@@ -3,51 +3,130 @@ import { useRef } from "react";
 import { ExternalLink, Github, Folder } from "lucide-react";
 
 const projects = [
-  {
-    title: "NextJenJobs",
-    description:
-      "A full-featured job application platform with React.js frontend and Spring Boot backend. Features JWT-based authentication, role-based access control, an admin panel for job management, and a user module for applications.",
-    stack: ["React.js", "Java", "Spring Boot", "SQL", "JWT"],
-    highlights: [
-      "JWT Auth & RBAC",
-      "Admin Panel",
-      "REST API",
-      "SQL Optimization",
-    ],
-    featured: true,
-    github: "https://github.com/Harry212002/NextJenJobs.git",
-    live: "https://github.com/Harry212002/NextJenJobs.git",
-  },
-  {
-    title: "Make My Resume",
-    description:
-      "A resume builder platform where users log in, choose a default resume theme, fill in details, and download the resulting document as a PDF. Built with a Node.js/Express backend and MongoDB.",
-    stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
-    highlights: [
-      "PDF Generation",
-      "Theme Selection",
-      "JWT Auth",
-      "Form Validation",
-    ],
-    featured: true,
-    github: "https://github.com/Harry212002/ResumeMaker.git",
-    live: "https://github.com/Harry212002/ResumeMaker.git",
-  },
-  {
-    title: "TaskNest",
-    description:
-      "A full-stack task management web app for creating, managing, and tracking tasks with prioritization, deadlines, and real-time updates. Includes task reminders, dynamic filtering, and progress tracking.",
-    stack: ["Python", "Django", "PostgreSQL", "HTML/CSS", "Bootstrap"],
-    highlights: [
-      "Task Reminders",
-      "Dynamic Filtering",
-      "Progress Tracking",
-      "Responsive UI",
-    ],
-    featured: false,
-    github: "https://github.com/Harry212002/NextJenJobs.git",
-    live: "https://github.com/Harry212002/NextJenJobs.git",
-  },
+  
+    {
+      title: "AlgoPandas Market Insights",
+      description:
+        "A comprehensive stock market analytics platform providing real-time market data, stock insights, sector analysis, financial news, and automated trading signals. Features candlestick pattern detection using OHLC data, paper trading, strategy backtesting, and automated order execution through broker integrations.",
+      stack: [
+        "Python",
+        "Django",
+        "Pandas",
+        "PostgreSQL",
+        "AWS S3",
+        "REST APIs",
+        "Cron Jobs",
+      ],
+      highlights: [
+        "Stock Market Analytics",
+        "Candlestick Pattern Detection",
+        "Automated Trading Signals",
+        "Paper Trading & Backtesting",
+        "Broker API Integration",
+        "Market Data Pipelines",
+      ],
+      featured: true,
+      github: "",
+      live: "https://marketinsights.algopandas.com/",
+    },
+    {
+      title: "Copy Trading Platform",
+      description:
+        "A scalable copy trading platform enabling investors to automatically replicate trades from professional traders across multiple broker accounts. Supports real-time trade execution, portfolio synchronization, subscription management, and comprehensive trading performance analytics.",
+      stack: [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Docker",
+        "Pandas",
+        "REST APIs",
+        "Broker APIs",
+      ],
+      highlights: [
+        "40+ RESTful APIs",
+        "Multi-Broker Integration",
+        "Concurrent Order Processing",
+        "Real-Time Portfolio Sync",
+        "Subscription Lifecycle Management",
+        "Portfolio Analytics",
+      ],
+      featured: true,
+      github: "",
+      live: "",
+    },
+    {
+      title: "AutoPayment – Payment Gateway Platform",
+      description:
+        "A scalable fintech payment gateway platform supporting high-volume deposit and withdrawal processing across multiple client applications. Features dynamic UPI allocation, QR-based payments, automated transaction reconciliation, secure payment validation, and role-based transaction approval workflows.",
+      stack: [
+        "Python",
+        "Flask",
+        "React.js",
+        "PostgreSQL",
+        "AWS S3",
+        "Pandas",
+        "Docker",
+        "REST APIs",
+      ],
+      highlights: [
+        "50+ RESTful APIs",
+        "50,000+ Daily Transactions",
+        "Dynamic UPI Allocation",
+        "QR-Based Payments",
+        "Automated Reconciliation",
+        "UTR Verification",
+        "Encrypted API Communication",
+      ],
+      featured: true,
+      github: "",
+      live: "",
+    },
+    {
+      title: "NextJenJobs",
+      description:
+        "A full-featured job application platform with React.js frontend and Spring Boot backend. Features JWT-based authentication, role-based access control, an admin panel for job management, and a user module for applications.",
+      stack: ["React.js", "Java", "Spring Boot", "SQL", "JWT"],
+      highlights: [
+        "JWT Auth & RBAC",
+        "Admin Panel",
+        "REST API",
+        "SQL Optimization",
+      ],
+      featured: true,
+      github: "https://github.com/Harry212002/NextJenJobs.git",
+      live: "https://github.com/Harry212002/NextJenJobs.git",
+    },
+    {
+      title: "Make My Resume",
+      description:
+        "A resume builder platform where users log in, choose a default resume theme, fill in details, and download the resulting document as a PDF. Built with a Node.js/Express backend and MongoDB.",
+      stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+      highlights: [
+        "PDF Generation",
+        "Theme Selection",
+        "JWT Auth",
+        "Form Validation",
+      ],
+      featured: true,
+      github: "https://github.com/Harry212002/ResumeMaker.git",
+      live: "https://github.com/Harry212002/ResumeMaker.git",
+    },
+    {
+      title: "TaskNest",
+      description:
+        "A full-stack task management web app for creating, managing, and tracking tasks with prioritization, deadlines, and real-time updates. Includes task reminders, dynamic filtering, and progress tracking.",
+      stack: ["Python", "Django", "PostgreSQL", "HTML/CSS", "Bootstrap"],
+      highlights: [
+        "Task Reminders",
+        "Dynamic Filtering",
+        "Progress Tracking",
+        "Responsive UI",
+      ],
+      featured: false,
+      github: "https://github.com/Harry212002/NextJenJobs.git",
+      live: "https://github.com/Harry212002/NextJenJobs.git",
+    },
+  
 ];
 
 function FadeIn({ children, delay = 0, className = "" }) {
